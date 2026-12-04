@@ -60,6 +60,26 @@ tw-sung-ttf:
   license_files: [LICENSE.md]
   download: {zip: 'https://www.cns11643.gov.tw/opendata/Fonts_Sung.zip'}
 
+edusong-ttf:
+  name: 教育部標準宋體UN
+  category: 明體
+  path: serif/edusong-ttf
+  languages: [zh-TW]
+  appearance: 正式明體（宋體），依教育部國字標準字體
+  use: 文件指定「教育部標準宋體」時使用原字型；公文、教材等正式文件
+  glyphs: 28983
+  license: 創用 CC 姓名標示-禁止改作 3.0 臺灣版（CC BY-ND 3.0 TW）
+  commercial: 可
+  embed: 可（OS/2 fsType 8：可編輯嵌入）
+  redistribute: 可（須原樣散布、標示中華民國教育部）
+  outline: TrueType
+  pdf_chromium: 一般內嵌（只保留用到的字）
+  source: https://language.moe.gov.tw/
+  version: eduSong_Unicode.zip（Version 4.4, December, 2025；取得日 2026-12-05）
+  files: [edusong_Unicode.ttf]
+  license_files: [LICENSE.md]
+  download: {zip: 'https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/eduSong_Unicode.zip'}
+
 liberation-serif-ttf:
   name: Liberation Serif
   category: 西文

@@ -12,6 +12,7 @@
 |---|---|---|---|---|---|---|
 | `tw-kai-ttf` | 全字庫正楷體 | 楷書（代替標楷體） | 繁中 | 一般（含擴充 B、Plus） | 政府資料開放授權條款第 1 版 | 104 MB |
 | `tw-sung-ttf` | 全字庫正宋體 | 明體（代替新細明體） | 繁中 | 一般（含擴充 B、Plus） | 政府資料開放授權條款第 1 版 | 116 MB |
+| `edusong-ttf` | 教育部標準宋體UN | 明體（文件指定教育部標準宋體時用原字型） | 繁中 | 一般 | CC BY-ND 3.0 TW（姓名標示-禁止改作） | 20 MB |
 | `noto-sans-tc-ttf` | Noto Sans TC（思源黑體） | 黑體 | 繁中 | 400／500／700／900 | SIL OFL 1.1 | 27 MB |
 | `noto-sans-sc-ttf` | Noto Sans SC | 黑體 | 簡中 | 400／500／700／900 | SIL OFL 1.1 | 40 MB |
 | `noto-sans-jp-ttf` | Noto Sans JP | 黑體 | 日文 | 400／500／700／900 | SIL OFL 1.1 | 22 MB |
@@ -32,7 +33,7 @@
 | `noto-sans-symbols2-ttf` | Noto Sans Symbols 2 | 符號、幾何圖形（✓ ✗ ☑ ☒ ■ □ ▲ ● ★ 箭頭） | — | 一般 | SIL OFL 1.1 | 1.2 MB |
 | `noto-sans-symbols-ttf` | Noto Sans Symbols | 符號（⚐ ⚑ ⓵ ⓶、技術符號等，與上者互補） | — | 一般 | SIL OFL 1.1 | 0.2 MB |
 
-合計約 467 MB。詳細欄位（外觀、適用場合、來源、版本、下載方式）見 [`fonts.yaml`](fonts.yaml)。
+合計約 487 MB。詳細欄位（外觀、適用場合、來源、版本、下載方式）見 [`fonts.yaml`](fonts.yaml)。
 
 ## 資料夾
 
@@ -40,7 +41,7 @@
 
 ```text
 kai/       楷書：tw-kai-ttf
-serif/     明體：tw-sung-ttf、noto-serif-tc／sc／jp／kr-ttf
+serif/     明體：tw-sung-ttf、edusong-ttf、noto-serif-tc／sc／jp／kr-ttf
 sans/      黑體：noto-sans-tc／sc／jp／kr-ttf
 mono/      等寬（程式碼等特殊用途）：sarasa-mono-tc-ttf、noto-sans-mono-ttf
 latin/     西文：liberation-serif／sans／mono-ttf、carlito-ttf、caladea-ttf、noto-sans-ttf、noto-serif-ttf
