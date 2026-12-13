@@ -26,7 +26,7 @@ function tables(file) {
 for (const [id, f] of Object.entries(registry)) {
   console.log(`${id}`);
   if (!id.endsWith("-ttf")) bad("id 須以 -ttf 結尾");
-  const CAT = { 楷書: "kai", 明體: "serif", 黑體: "sans", 等寬: "mono", 西文: "latin", 符號: "symbols" };
+  const CAT = { 楷書: "kai", 明體: "serif", 黑體: "sans", 手寫: "hand", 等寬: "mono", 西文: "latin", 符號: "symbols" };
   if (f.path !== `${CAT[f.category]}/${id}`) bad(`path 須為 ${CAT[f.category] || "（未知類別）"}/${id}（依類別分資料夾）`);
   for (const n of f.files) {
     const p = path.join(DIR, f.path, n);

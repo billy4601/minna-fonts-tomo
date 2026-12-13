@@ -8,8 +8,8 @@
 #   - id 結尾 -ttf 標示 TrueType。
 #
 # 欄位：
-#   name        名稱            category   類別（楷書／明體／黑體／等寬／西文／符號）
-#   path        資料夾：依類別放在 kai／serif／sans／mono／latin／symbols 之下
+#   name        名稱            category   類別（楷書／明體／黑體／手寫／等寬／西文／符號）
+#   path        資料夾：依類別放在 kai／serif／sans／hand／mono／latin／symbols 之下
 #   languages   主要語言        appearance 外觀            use   適用場合
 #   license     授權            commercial／embed／redistribute  可否商用／嵌入 PDF／隨 repo 散布
 #   outline     外框格式        pdf_chromium  Chromium 產生 PDF 時的內嵌方式（實測）
@@ -394,6 +394,90 @@ noto-serif-kr-ttf:
   license_files: [OFL.txt]
   download: {google: Noto Serif KR}
   faces: {NotoSerifKR-Regular.ttf: '400', NotoSerifKR-Bold.ttf: '700'}
+
+iansui-ttf:
+  name: 芫荽（Iansui）
+  category: 手寫
+  path: hand/iansui-ttf
+  languages: [zh-TW]
+  appearance: 硬筆楷書：Klee One 改作，字形依教育部標準字體；Big5 常用字約 99%
+  use: 繁體中文之手寫風格內文、賀卡、童書、學習單
+  glyphs: null
+  license: SIL Open Font License 1.1
+  commercial: 可
+  embed: 可
+  redistribute: 可（須附 OFL.txt）
+  outline: TrueType（固定字重）
+  pdf_chromium: 一般內嵌（只保留用到的字）
+  source: https://github.com/ButTaiwan/iansui
+  version: Google Fonts 下載清單（取得日 2026-12-13）
+  files: [Iansui-Regular.ttf]
+  license_files: [OFL.txt]
+  download: {google: Iansui}
+  faces: {Iansui-Regular.ttf: '400'}
+
+klee-one-ttf:
+  name: Klee One
+  category: 手寫
+  path: hand/klee-one-ttf
+  languages: [ja]
+  appearance: 鉛筆或鋼筆手寫風格，楷書與仿宋之間；日本字形
+  use: 日文之手寫風格內文、賀卡（與芫荽同源，中日混排一致）
+  glyphs: null
+  license: SIL Open Font License 1.1
+  commercial: 可
+  embed: 可
+  redistribute: 可（須附 OFL.txt）
+  outline: TrueType（固定字重）
+  pdf_chromium: 一般內嵌（只保留用到的字）
+  source: https://github.com/fontworks-fonts/Klee
+  version: Google Fonts 下載清單（取得日 2026-12-13）
+  files: [KleeOne-Regular.ttf, KleeOne-SemiBold.ttf]
+  license_files: [OFL.txt]
+  download: {google: Klee One}
+  faces: {KleeOne-Regular.ttf: '400', KleeOne-SemiBold.ttf: '600'}
+
+yuji-syuku-ttf:
+  name: Yuji Syuku
+  category: 手寫
+  path: hand/yuji-syuku-ttf
+  languages: [ja]
+  appearance: 毛筆書法（書家片岡祐慈之手跡數位化），端正而親切；日本字形，缺台灣字形之「戶」等字
+  use: 日文賀詞、標題（毛筆字）；不宜用於繁體中文
+  glyphs: null
+  license: SIL Open Font License 1.1
+  commercial: 可
+  embed: 可
+  redistribute: 可（須附 OFL.txt）
+  outline: TrueType（固定字重）
+  pdf_chromium: 一般內嵌（只保留用到的字）
+  source: https://github.com/Kinutafontfactory/Yuji
+  version: Google Fonts 下載清單（取得日 2026-12-13）
+  files: [YujiSyuku-Regular.ttf]
+  license_files: [OFL.txt]
+  download: {google: Yuji Syuku}
+  faces: {YujiSyuku-Regular.ttf: '400'}
+
+zen-kurenaido-ttf:
+  name: Zen Kurenaido
+  category: 手寫
+  path: hand/zen-kurenaido-ttf
+  languages: [ja]
+  appearance: 原子筆手寫風格（去除毛筆筆觸、只留字的骨架）；日本字形，缺台灣字形之「戶」等字
+  use: 日文之輕鬆手寫內文、卡片；不宜用於繁體中文
+  glyphs: null
+  license: SIL Open Font License 1.1
+  commercial: 可
+  embed: 可
+  redistribute: 可（須附 OFL.txt）
+  outline: TrueType（固定字重）
+  pdf_chromium: 一般內嵌（只保留用到的字）
+  source: https://github.com/googlefonts/zen-kurenaido
+  version: Google Fonts 下載清單（取得日 2026-12-13）
+  files: [ZenKurenaido-Regular.ttf]
+  license_files: [OFL.txt]
+  download: {google: Zen Kurenaido}
+  faces: {ZenKurenaido-Regular.ttf: '400'}
 
 noto-sans-mono-ttf:
   name: Noto Sans Mono
