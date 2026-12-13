@@ -20,6 +20,10 @@
 | `noto-serif-sc-ttf` | Noto Serif SC | 明體 | 簡中 | 400／700 | SIL OFL 1.1 | 28 MB |
 | `noto-serif-jp-ttf` | Noto Serif JP | 明體 | 日文 | 400／700 | SIL OFL 1.1 | 15 MB |
 | `noto-serif-kr-ttf` | Noto Serif KR | 明體 | 韓文 | 400／700 | SIL OFL 1.1 | 27 MB |
+| `iansui-ttf` | 芫荽（Iansui） | 手寫（硬筆楷書，依教育部標準字體） | 繁中 | 一般 | SIL OFL 1.1 | 9.0 MB |
+| `klee-one-ttf` | Klee One | 手寫（鉛筆、鋼筆；與芫荽同源） | 日文 | 400／600 | SIL OFL 1.1 | 15 MB |
+| `yuji-syuku-ttf` | Yuji Syuku | 手寫（毛筆書法；賀詞、標題） | 日文 | 一般 | SIL OFL 1.1 | 8.0 MB |
+| `zen-kurenaido-ttf` | Zen Kurenaido | 手寫（原子筆） | 日文 | 一般 | SIL OFL 1.1 | 4.1 MB |
 | `liberation-serif-ttf` | Liberation Serif | 西文（代替 Times New Roman，字寬相同） | 英文 | 一般／斜／粗／粗斜 | SIL OFL 1.1 | 1.4 MB |
 | `liberation-sans-ttf` | Liberation Sans | 西文（代替 Arial，字寬相同） | 英文 | 一般／斜／粗／粗斜 | SIL OFL 1.1 | 1.6 MB |
 | `liberation-mono-ttf` | Liberation Mono | 西文（代替 Courier New，字寬相同） | 英文 | 一般／斜／粗／粗斜 | SIL OFL 1.1 | 1.1 MB |
@@ -32,7 +36,7 @@
 | `noto-sans-symbols2-ttf` | Noto Sans Symbols 2 | 符號、幾何圖形（✓ ✗ ☑ ☒ ■ □ ▲ ● ★ 箭頭） | — | 一般 | SIL OFL 1.1 | 1.2 MB |
 | `noto-sans-symbols-ttf` | Noto Sans Symbols | 符號（⚐ ⚑ ⓵ ⓶、技術符號等，與上者互補） | — | 一般 | SIL OFL 1.1 | 0.2 MB |
 
-合計約 467 MB。詳細欄位（外觀、適用場合、來源、版本、下載方式）見 [`fonts.yaml`](fonts.yaml)。
+合計約 503 MB。日文手寫字型（Klee One 除外）缺台灣字形之「戶」等字，不宜用於繁體中文。詳細欄位（外觀、適用場合、來源、版本、下載方式）見 [`fonts.yaml`](fonts.yaml)。
 
 ## 資料夾
 
@@ -42,6 +46,7 @@
 kai/       楷書：tw-kai-ttf
 serif/     明體：tw-sung-ttf、noto-serif-tc／sc／jp／kr-ttf
 sans/      黑體：noto-sans-tc／sc／jp／kr-ttf
+hand/      手寫：iansui-ttf、klee-one-ttf、yuji-syuku-ttf、zen-kurenaido-ttf
 mono/      等寬（程式碼等特殊用途）：sarasa-mono-tc-ttf、noto-sans-mono-ttf
 latin/     西文：liberation-serif／sans／mono-ttf、carlito-ttf、caladea-ttf、noto-sans-ttf、noto-serif-ttf
 symbols/   符號：noto-sans-symbols-ttf、noto-sans-symbols2-ttf
